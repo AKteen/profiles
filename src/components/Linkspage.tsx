@@ -28,7 +28,7 @@ const links = [
   },
   {
     id: "portfolio-link",
-    href: "https://newportfolio-jade-six.vercel.app/",
+    href: "https://www.adityakulkarni.pro/",
     label: "Portfolio",
     hint: "Selected work",
     icon: Globe,
